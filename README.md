@@ -1,16 +1,11 @@
-# multiple-linear-regression
-MULTIPLE LINEAR REGRESSION
+# Multiple Linear Regression
 
-Project Description:
-This project implements Multiple Linear Regression using Python.
+## About the Project
+This project is based on Multiple Linear Regression using Python. The main aim is to understand how multiple independent variables affect one dependent variable.
 
-Variables:
-- Y  = Dependent Variable
-- X1 = Independent Variable 1
-- X2 = Independent Variable 2
-- X3 = Independent Variable 3
+In this project, we use three independent variables (X1, X2, X3) to predict the dependent variable (Y).
 
-Requirements:
+## Tools and Libraries Used
 - Python
 - Jupyter Notebook
 - Pandas
@@ -19,30 +14,21 @@ Requirements:
 - Seaborn
 - Scikit-learn
 
-Installation:
-Install the required libraries using:
+## How to Run
+1. Open the Jupyter Notebook.
+2. Install the required Python libraries.
+3. Run the given code.
+4. Check the graphs and regression results.
 
-pip install pandas numpy matplotlib seaborn scikit-learn
+## Graphs Included
+- Y vs X1
+- Y vs X2
+- Y vs X3
+- Correlation Heatmap
+- Actual vs Predicted Values
 
-How to Run:
-1. Open Jupyter Notebook.
-2. Load the Python code.
-3. Run all cells.
-4. View the regression results and graphs.
+## Result
+The project shows the relationship between the variables using graphs. It also calculates the regression coefficients, R-squared value, and Mean Squared Error.
 
-Graphical Representations:
-1. Scatter Plot (Y vs X1)
-2. Scatter Plot (Y vs X2)
-3. Scatter Plot (Y vs X3)
-4. Correlation Heatmap
-5. Actual vs Predicted Graph
-
-Output:
-- Regression coefficients
-- Intercept
-- R-squared score
-- Mean Squared Error
-- Regression Equation
-
-Conclusion:
-Multiple Linear Regression is used to analyze the relationship between one dependent variable and multiple independent variables.
+## Conclusion
+Through this project, I learned how to apply Multiple Linear Regression in Python and how to represent the results using different graphs.
